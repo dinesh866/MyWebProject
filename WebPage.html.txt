@@ -1,0 +1,11 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My CI Project</title>
+</head>
+<body>
+    <h1>Welcome to CI with Jenkins!</h1>
+    <p>This is my first web development CI project.</p>
+</body>
+</html>
